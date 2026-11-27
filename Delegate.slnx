@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01_TemperatureAlertApp/01_TemperatureAlertApp.csproj" />
+  <Project Path="02_NumberCheck/02_NumberCheck.csproj" Id="2b345146-99bc-4760-a81c-89b6d370a9c2" />
+  <Project Path="03_ExamResultDelegate/03_ExamResultDelegate.csproj" Id="39b0bd86-123f-4b0d-a3a2-3c2e71d33173" />
+  <Project Path="04_WordCheckDelegate/04_WordCheckDelegate.csproj" Id="dbe68125-ea90-464f-80e5-c432fe51bb7b" />
+</Solution>
